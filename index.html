@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
    <style>
-    /* ================== ریست ================== */
+   
     *, *::before, *::after {
         margin: 0;
         padding: 0;
         box-sizing: border-box;
     }
 
-    /* ================== پس‌زمینه صفحه ================== */
+   
     body {
         min-height: 100vh;
         display: flex;
@@ -26,7 +26,6 @@
             radial-gradient(circle at 85% 85%, rgba(236,72,153,.16), transparent 45%);
     }
 
-    /* ================== کارت اصلی ================== */
     .todo {
         width: 420px;
         max-width: 94vw;
@@ -38,7 +37,7 @@
         position: relative;
     }
 
-    /* ---------- عنوان کارت ---------- */
+    
     .todo::before {
         content: '📝 My Tasks';
         display: block;
@@ -54,7 +53,7 @@
         -webkit-text-fill-color: transparent;
     }
 
-    /* ---------- نوار رنگی بالای کارت ---------- */
+  
     .todo::after {
         content: '';
         position: absolute;
@@ -66,8 +65,7 @@
         background: linear-gradient(90deg, #6366f1, #ec4899, #22d3ee);
     }
 
-    /* ================== ردیف ورودی ================== */
-    .row {
+       .row {
         display: flex;
         gap: 10px;
         margin-bottom: 22px;
@@ -120,11 +118,11 @@
         transform: scale(.96);
     }
 
-    /* ================== لیست تسک‌ها ================== */
+    
     #list {
         max-height: 55vh;
         overflow-y: auto;
-        overflow-x: hidden; /* ✅ جدید: جلوگیری از اسکرول‌بار افقی موقع فرار کارت */
+        overflow-x: hidden; 
         padding-left: 4px;
         scrollbar-width: thin;
         scrollbar-color: rgba(255,255,255,.2) transparent;
@@ -139,7 +137,7 @@
         border-radius: 3px;
     }
 
-    /* ---------- پیام لیست خالی ---------- */
+    
     #list:empty::before {
         content: 'No tasks yet ✍️';
         display: block;
@@ -149,7 +147,7 @@
         font-size: .9rem;
     }
 
-    /* ================== هر کارت تسک ================== */
+    
     #list > div {
         display: flex;
         flex-wrap: wrap;
@@ -175,7 +173,7 @@
         to   { opacity: 1; transform: translateY(0) scale(1); }
     }
 
-    /* ================== عنوان تسک ================== */
+   
     .todo h2 {
         flex: 1 1 100%;
         min-width: 0;
@@ -186,7 +184,7 @@
         line-height: 1.5;
     }
 
-    /* ================== دکمه‌های edit و delete ================== */
+  
     .todo span {
         font-size: .8rem;
         padding: 5px 14px;
@@ -222,7 +220,7 @@
         cursor: pointer;
     } */
 
-    /* ---------- خط تاریخ و ساعت (span پنجم) ---------- */
+    
     #list > div > span:nth-child(5) {
         flex: 1 1 100%;
         min-width: 0;
@@ -239,13 +237,12 @@
         white-space: normal;
     }
 
-    /* ---------- خط خوردن تسک وقتی چک‌باکس تیک می‌خوره ---------- */
+  
     /* #list > div:has(input:checked) h2 {
         text-decoration: line-through;
         opacity: .45;
     } */
 
-    /* ================== ریسپانسیو ================== */
     @media (max-width: 480px) {
         .todo {
             padding: 22px 16px;
@@ -258,7 +255,7 @@
         }
     }
 
-    /* ================== انیمیشن حذف ✅ (فیکس‌شده) ================== */
+    
     #list > div.del {
         animation: slideOut 1s ease-in forwards;
         pointer-events: none;
